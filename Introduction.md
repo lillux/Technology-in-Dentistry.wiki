@@ -1,6 +1,3 @@
-# Introduction
-
-
 This work was made to give an insight into the use of _medical modeling_ and of its dental applications in combination with _additive manufacturing technologies_, which have potential for significant impact on clinical practice and dental research.\
 The digital management of medical diagnostic images is treated focusing on the practical use, through the use of segmentation software and extraction of three-dimensional digital models of parts of the human organism. There is an overview on the management of digital models to obtain, through the 3D printing process, real three-dimensional models of anatomical parts and pathological lesions.\
 Diagnostic images processing is a process that generates a large amount of data, which can be further processed to improve patient management and treatment. The three-dimensional visualization of the patient's reconstructions gives the physician an in-depth view of the clinical situation, and makes it possible to design accurate and often minimally invasive treatment plans. The clinical researcher can now use various technologies to analyze images and produce physical object, which serve as an aid to diagnosis and therapy.\
