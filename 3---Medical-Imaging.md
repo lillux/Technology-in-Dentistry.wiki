@@ -119,9 +119,9 @@ This imaging technique allows good visualization of the body’s soft
 tissues, but bone margins are difficult to detect, especially at the
 level of alveolar processes. Some groups have however started to explore
 the potential of MRI also in the diagnosis of bone pathology
-[18] and its microstructure [19]
+[18] and its microstructure [19].
 
-.
+<img title="reconstruction of bone trabeculae using two different imaging techniques. From Weiger et al \parencite Ref. [19]" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/trabecole_CTvsMR.JPG" >
 
 ### Surface scans
 
@@ -155,11 +155,10 @@ acquiring a series of partially superimposed pictures around the object
 to be scanned; the images are then processed by algorithms to give a
 digital 3D model [117].
 
-![Photogrammetry protocol developed by Salazar-Gamarra et al
+<img title="Photogrammetry protocol developed by Salazar-Gamarra et al
 [117] for scanning a face using a mobile phone and 123D Catch
 software (now no longer
-active).[]{data-label="fig:photogramm_capture"}](photogramm_capture){width="80.00000%"
-height="\textheight"}
+active)." src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/photogramm_capture.jpg" >
 
 Problems related to scans
 -------------------------
@@ -174,9 +173,10 @@ number of voxels with the same volume) makes it possible to partially
 compensate for the problem.\
 This problem is always to be taken into account during image
 segmentation, because it affects the quality of the details and the
-discrimination of the boundary of different tissues.
+discrimination of the boundary of different tissues.\
 
-\
+<img title="Illustration of the partial pixel effect: {A}: shows the actual shape of the object; {B}: shows the pixel grid applied to the original shape; {C} shows the partial pixel effect, where each pixel receives a gray scale according to the average density of the pixel, causing loss of detail. From Bibbs et al Ref. [1]" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/black_partial_pixel.jpg"  >
+
 In optical scans, a frequent problem is the presence of ***noise*** on
 the surface of the scan. This is due to various causes, but this problem
 can be solved with algorithms that calculate the average of the
@@ -184,13 +184,12 @@ curvature of the surface and remove the points that deviate from it (the
 variance in the distribution of points is often an adjustable parameter
 in the cleaning algorithm ).
 
-![(1) shows the original morphology of the object. (2) shows the
+<img title="(1) shows the original morphology of the object. (2) shows the
 reconstruction obtained from the scan. (3) shows the evaluation of the
 homogeneity of the scan surface. (4) shows the selected points that
 deviate from the average position of the points on the surface. (5)
-clean scan (*denoising*). Modified From Bibbs et al
-[@Reference1].[]{data-label="fig:orizontal_noise"}](orizontal_noise){width="\textwidth"
-height="\textheight"}
+clean scan (denoising). Modified From Bibbs et al
+Ref. [1]." src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/orizontal_noise.png"  >
 
 The security of medical images
 ------------------------------
@@ -263,11 +262,9 @@ are corrupted.\
 QuickHash GUI is a cross-platform open-source software with a graphical
 interface, which allows to create hash of files and folders and to check
 their authenticity [65].
-
-![scheme of a hash function: an input is processed with a hash function,
+<img title="scheme of a hash function: an input is processed with a hash function,
 which results in a standardized output. From
-*Wikipedia*[]{data-label="fig:Hash_function"}](Hash_function){width="60.00000%"
-height="\textheight"}
+Wikipedia" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/Hash_function.png"  >
 
 ### Evaluation of the Data Source
 
