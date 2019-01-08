@@ -465,7 +465,7 @@ require little or no cooling during printing, to prevent *shrinkage*
 deformation.
 
 ### Support
-<img align="right" width="300" height="300" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/Supports.JPG">
+<img width="50% width" height="50% height" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/Supports.JPG">
 
 The menu ***Support*** gives the possibility to create supports for the
 suspended or strongly inclined areas of the model. Various parameters
@@ -484,21 +484,21 @@ model to be printed, without touching it; it serves to prime the
 extruder, to extrude the material before printing so that the nozzle is
 ready to start the first layer.
 
-<img align="right" width="200" height="200" title="skirt" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/skirt.JPG">
+<img width="200" height="200" title="skirt" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/skirt.JPG">
 
 **Brim** is a contour that joins to the edge of the first layer of the
 object. Its width can be adjusted and is an important help to keep the
 models sticking to the floor. It is also easy to remove and leaves
 virtually no marks on the model.
 
-<img align="right" width="200" height="200" title="brim" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/brim.JPG">
+<img width="200" height="200" title="brim" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/brim.JPG">
 
 **Raft** is a few layers thick grid, produced between the printing plate
 and the object. Raft improves the adhesion even on an irregular surface
 and allows a good distribution of heat to the model. Useful for printing
 materials that deform greatly due to the printing process.
 
-<img align="right" width="400" height="200" title="raft" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/raft.JPG">
+<img width="400" height="200" title="raft" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/raft.JPG">
 
 ### Fixes, Special Modes ed Experimental
 
