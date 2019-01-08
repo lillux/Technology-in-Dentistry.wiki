@@ -362,8 +362,8 @@ Line Direction*). Manual adjustment of the infill line angle is a quick
 method in which the design of simple three-dimensional scaffolds can be
 performed [@Reference138].
 
-<img title="***Infill pattern***: *Grid*; from left to right, progressive ***Infill
-density***" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/numbers_grid_infillDens.png">
+<img title="Infill pattern: Grid; from left to right, progressive Infill
+density" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/numbers_grid_infillDens.png">
 
 ### Material
 
@@ -398,9 +398,7 @@ be adjusted with appropriate tests, together with extrusion temperature
 and *jerk*.
 
 ### Speed
-
-[R]{}[0.4]{} ![image](estrusore_diag){width="40.00000%"
-height="\textheight"}
+<img align="right" height="100" width="100" title="Direct extruder" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/estrusore_diag.jpg">
 
 The ***Speed*** menu allows you to set the print speed. You can adjust
 the print speed of the shell and infill separately, the speed of travels
