@@ -1,4 +1,4 @@
-3D Printing Process {#Chapter5}
+3D Printing Process
 ===================
 
 3D printing, also called *rapid prototyping* or *additive
