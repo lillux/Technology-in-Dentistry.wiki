@@ -1,6 +1,3 @@
-3D Models in Dentistry {#Chapter6}
-======================
-
 We discussed how to get a 3D digital model from diagnostic images and
 how to convert it into a physical model using 3D printing. Both the
 digital model and the physical model are elements that can elevate the
