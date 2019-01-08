@@ -344,8 +344,8 @@ Title = {Intraoral Scanner Technologies: A Review to Make a Successful Impressio
 	Volume = {2014; 43: 1293–1301},
 Year = {2014}"
 
-[117]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4881215/ Author = {Rodrigo Salazar-Gamarra Rosemary Seelaus Jorge Vicente Lopes da Silva Airton Moreira da Silva and Luciano Lauria Dib},
-Title = {Monoscopic photogrammetry to obtain 3D models by a mobile device: a method for making facial prostheses},
+[117]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4881215/ "Author = {Rodrigo Salazar-Gamarra Rosemary Seelaus Jorge Vicente Lopes da Silva Airton Moreira da Silva and Luciano Lauria Dib},
+Title = {Monoscopic photogrammetry to obtain 3D models by a mobile device: a method for making facial prostheses},"
 
 [1]: https://www.elsevier.com/books/medical-modelling/bibb/978-1-78242-300-3 "Author = {Richard Bibb Dominic Eggbeer and Abby Paterson},
 Title = { Medical Modelling - The Application of Advanced Design and Rapid Prototyping Techniques in Medicine},"
