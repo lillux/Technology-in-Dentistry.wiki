@@ -362,8 +362,8 @@ Line Direction*). Manual adjustment of the infill line angle is a quick
 method in which the design of simple three-dimensional scaffolds can be
 performed [@Reference138].
 
-![***Infill pattern***: *Grid*; from left to right, progressive ***Infill
-density***.[]{data-label="fig:numbers_grid_infillDens"}](https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/numbers_grid_infillDens.png)
+<img title="***Infill pattern***: *Grid*; from left to right, progressive ***Infill
+density***" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/numbers_grid_infillDens.png"
 
 ### Material
 
