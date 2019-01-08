@@ -90,6 +90,7 @@ Format*) [@Reference143].
 
 #### Geometrical modeling
 <img align="right" height="200" width="200" title="cube made with geometric modeling; the lowest number of faces is used to describe the cube." src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/cube_geom.JPG">
+
 Geometrical modeling is used for the design of artificial parts, where the number of faces of
 the model must be optimized to simplify the design, the production and
 ensure the future adaptability of the design. The most widespread type
