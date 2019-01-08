@@ -10,10 +10,10 @@ from having only a diagnostic purpose to being often the foundation for
 treatment planning. At the root of modern digital diagnostics is the
 **DICOM** standard (***D**igital **I**maging and **CO**munication in
 **M**edicine*). The standard is freely available online and it can be
-freely used [@Reference27]. On this Standard is based the whole chain of
+freely used [27]. On this Standard is based the whole chain of
 modern patient management, from the acquisition of clinical and
 anamnestic data to diagnostic images, up to the transfer of data between
-different health workers and institution [@Reference25].
+different health workers and institution [25].
 
 Scanning the human body
 -----------------------
@@ -40,7 +40,7 @@ according to the *ALARA* principle), in which each voxel is represented
 in a shade of gray proportional to the attenuation of the X ray, by the
 tissue founded in the represented volume. The slices are acquired, one
 after the other, at a thickness (*slice thickness*) and a distance
-(*pitch*, [@Reference23]) that depend on the used tomograph and the
+(*pitch*, [23]) that depend on the used tomograph and the
 implemented scanning protocol. The acquired slices are then ordered to
 form a series, and each slice is interpolated with the subsequent,
 allowing to obtain a volume.\
@@ -53,13 +53,13 @@ base of modern radiological diagnosis and therapy.
 
 CBCT is a technique that uses the same physical principles as CT, but
 presents differences due to scan procedure and reconstruction algorithms
-[@Reference12], [@Reference13].\
+[12], [13].\
 The CBCT scanner uses a conical beam of X-rays, which is rotated around
 the region to be scanned (**ROI** - *region of interest*) and is
 detected by a sensor, placed orthogonal to the beam. The conical beam
 allows to acquire a volume during the revolution, so the scans are
 faster and with a lower dose of radiation absorbed by the patient than a
-conventional CT [@Reference14].\
+conventional CT [14].\
 CBCT equipment is smaller and mechanically less complex than
 conventional CTs; these characteristics, associated with the scanning
 speed and the lower cost, have made it widespread, especially in the
@@ -67,11 +67,11 @@ diagnostic of the oromaxillofacial region. The reduced FOV allows to
 reduce the absorption of radiation and to provide high resolution 3D
 reconstructions. Interesting is also the fact that these devices, given
 their small size, have been used as an intraoperative aid during surgery
-[@Reference15] and during endodontic therapy procedures in selected
-cases [@Reference16].\
+[15] and during endodontic therapy procedures in selected
+cases [16].\
 The diagnostic images obtained from the CBCT scan is the result of a
 first processing step, which allow to map in a three-dimensional space
-the data collected by the detector [@Reference11]. The images collected
+the data collected by the detector [11]. The images collected
 are processed with algorithms to reduce artifacts due to the scanning
 process. The scattering *noise* is prominent in the unprocessed images,
 so it is reduced through an image blur process (*blurring* or
@@ -92,7 +92,7 @@ density can be highlighted between the central and the peripheral area
 of an image, both on the horizontal and vertical axis. To partially
 obviate to this problem, the scanner must be calibrated with test
 samples provided by the manufacturer; variability remains even after
-calibration [@Reference17], but is considered acceptable for normal
+calibration [17], but is considered acceptable for normal
 procedures. However, the search for algorithms and techniques to reduce
 scanning artifacts is one of the fields in which innovations are most
 frequently presented.\
@@ -117,7 +117,7 @@ This imaging technique allows good visualization of the body’s soft
 tissues, but bone margins are difficult to detect, especially at the
 level of alveolar processes. Some groups have however started to explore
 the potential of MRI also in the diagnosis of bone pathology
-[@Reference18] and its microstructure [@Reference19]
+[18] and its microstructure [19]
 
 .
 
@@ -139,22 +139,22 @@ software assists the operator in the images acquisition, which are often
 processed in real time to provide the clinician with an instant view of
 the model being acquired. The three-dimensional model thus created can
 also contain the color of the scanned tissue (*textures*)
-[@Reference20].\
+[20].\
 The acquired models can be used in combination with models made by CT or
 MRI, where the oral tissues are less defined than the models obtained
 with surface scanners, and may present artifacts due to the presence of
 prostheses or metal restorations, in addition to not having information
 of the surface textures. This combination allows the creation of high
 quality models to accurately plan orthognathic surgery procedures
-[@Reference21], [@Reference22].\
+[21], [22].\
 Digital reconstructions of real objects can also be performed by means
 of a camera, with a technique called *Photogrammetry*. This consists in
 acquiring a series of partially superimposed pictures around the object
 to be scanned; the images are then processed by algorithms to give a
-digital 3D model [@Reference117].
+digital 3D model [117].
 
 ![Photogrammetry protocol developed by Salazar-Gamarra et al
-[@Reference117] for scanning a face using a mobile phone and 123D Catch
+[117] for scanning a face using a mobile phone and 123D Catch
 software (now no longer
 active).[]{data-label="fig:photogramm_capture"}](photogramm_capture){width="80.00000%"
 height="\textheight"}
@@ -198,7 +198,7 @@ medical history and diseases, as well as medical images. These files are
 often sent to colleagues for advice, shared for research purposes or
 shown to students during teaching. There are online libraries where
 diagnostic image sets are loaded for research purposes, and these are
-freely accessible on the web [@Reference24]. To allow a more secure
+freely accessible on the web [24]. To allow a more secure
 management of images preserving the possibility of sharing, several
 methods have been proposed.\
 Essential is the protection of patient data in the network in which the
@@ -219,7 +219,7 @@ Anonymization is not always necessary if images are to be kept in a
 private and protected archive, but should be used when the file is
 spread and there is a risk to the patient’s privacy.\
 Several software, open-source or commercial, have been proposed for the
-scope, for example DICOM Confidential [@Reference46].\
+scope, for example DICOM Confidential [46].\
 Anonymisation is an **irreversible** process, because is impossible to
 retrieve data after that they have been removed from the DICOM file.
 
@@ -241,7 +241,7 @@ also at the time of encryption-decryption. RSA is currently considered
 very safe, but it is also slower to calculate; for this reason RSA is
 used to generate keys, which is a process that is performed
 infrequently, while AES is used with RSA keys to encode data
-[@Reference25].\
+[25].\
 Encryption is a completely **reversible** process, because there is no
 loss of data during the process.
 
@@ -260,7 +260,7 @@ output will not match the original hash, which indicates that the data
 are corrupted.\
 QuickHash GUI is a cross-platform open-source software with a graphical
 interface, which allows to create hash of files and folders and to check
-their authenticity [@Reference65].
+their authenticity [65].
 
 ![scheme of a hash function: an input is processed with a hash function,
 which results in a standardized output. From
@@ -275,3 +275,83 @@ given by the digital signature. The digital signature is a sequence of
 characters that is issued by trustworthy entities after ascertaining the
 credentials of the applicant. The recipient of the data will then be
 able to discriminate the valid sender relying on his signature.
+
+[27]: https://www.dicomstandard.org/
+[25]: https://www.springer.com/la/book/9783642108495 "Digital Imaging and Communications in Medicine (DICOM) A Practical Introduction and Survival Guide Authors: Pianykh, Oleg S."
+[23]: https://radiopaedia.org/articles/pitch
+
+[12]: https://www.ncbi.nlm.nih.gov/pubmed/25168812 "Author = {Brullmann D, Schulze RKW.},
+	Journal = {Dentomaxillofac Radiol},
+	Title = {Spatial resolution in CBCT machines for dental/maxillofacial applications—what do we know today?},
+	Volume = {2015; 44:20140204},
+Year = {2015}"
+
+[13]: https://www.osapublishing.org/DirectPDFAccess/D1FA44D2-E195-D053-74FBE7B05DFDF9CA_996/josaa-1-6-612.pdf?da=1&id=996&seq=0&mobile=no "Author = {L. A. Feldkamp, L. C. Davis and J. W. Kress},
+Title = {Practical cone-beam algorithm},"
+
+[14]: https://www.ncbi.nlm.nih.gov/pubmed/19464146 "Author = {W. De Vos, J. Casselman, G. R. J. Swennen},
+	Journal = {Int. J. Oral Maxillofac. Surg},
+	Numpages = {609–625},
+	Title = {Cone-beam computerized tomography (CBCT) imaging of the oral and maxillofacial region: A systematic review of the literature.},
+	Volume = {2009; 38: 609–625},
+Year = {2009}"
+
+[15]: https://www.ncbi.nlm.nih.gov/pubmed/23522555 "Author = {Ball R. L. Barbizam J. V. Cohenca N.},
+	Journal = {Journal of Endodontics},
+	Numpages = {548–557},
+	Title = {Intraoperative Endodontic Applications of Cone-Beam Computed Tomography},
+	Volume = {39(4), 548–557},
+	Url = {doi:10.1016/j.joen.2012.11.038},
+Year = {2013}"
+
+[16]: https://www.ncbi.nlm.nih.gov/pubmed/23333491 "Author = {Klatt J.C. Heiland M. Marx S. Hanken H. Schmelzle R. Pohlenz P.},
+	Journal = {Journal of Cranio-Maxillofacial Surgery},
+	Title = {Clinical indication for intraoperative 3D imaging during open reduction of fractures of the mandibular angle.},
+	Volume = {41(5), e87–e90.},
+	Url = {doi:10.1016/j.jcms.2012.11.024},
+Year = {2013}"
+
+[11]: https://www.ncbi.nlm.nih.gov/pubmed/25263643 "Author = {Pauwels R Araki K Siewerdsen JH Thongvigitmanee SS},
+	Journal = {Dentomaxillofac Radiol},
+	Title = {Technical aspects of dental CBCT: state of the art.},
+	Volume = {2015; 44: 20140224},
+Year = {2015}"
+
+[17]: https://www.ncbi.nlm.nih.gov/pubmed/25315442 "Author = {Pauwels R Jacobs R Singer SR Mupparapu M},
+	Journal = {Dentomaxillofac Radiol},
+	Title = {CBCT-based bone quality assessment: are Hounsfield units applicable?},
+	Volume = {2015; 44: 20140238},
+Year = {2015}"
+
+[18]: https://www.ncbi.nlm.nih.gov/pubmed/29361274 "Author = {Singh S},
+	Journal = {Clinical Radiology},
+	Title = {Quantifying bone structure, micro-architecture, and pathophysiology with MRI},
+	Url = {https://doi.org/10.1016/j.crad.2017.12.010},
+Year = {2017}"
+
+[19]: https://www.ncbi.nlm.nih.gov/pubmed/23356986 "Author = {Markus Weiger. Marco Stampanoni. Klaas P. Pruessmann.},
+Title = {Direct depiction of bone microstructure using MRI with zero echo time},"
+
+[20]: https://www.ncbi.nlm.nih.gov/pubmed/29065652 "Author = {Raphaël Richert. Alexis Goujat. Laurent Venet.},
+Title = {Intraoral Scanner Technologies: A Review to Make a Successful Impression},"
+
+[21]: https://www.ncbi.nlm.nih.gov/pubmed/20591700 "Author = {Bong Chul Kim. Chae Eun Lee. Wonse  Park},
+	Title = {Integration accuracy of digital dental models and 3-dimensional computerized tomography images by sequential point- and surface-based markerless registration}"
+
+[22]: https://www.ncbi.nlm.nih.gov/pubmed/25015906 "Author = {S.H. Kang J.W. Lee S.H. Lim Y.H. Kim M.K. Kim},
+	Journal = {Int. J. Oral Maxillofac. Surg.},
+	Title = {Dental image replacement on cone beam computed tomography with three-dimensional optical scanning of a dental cast, occlusal bite, or bite tray impression.},
+	Volume = {2014; 43: 1293–1301},
+Year = {2014}"
+
+[117]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4881215/ Author = {Rodrigo Salazar-Gamarra Rosemary Seelaus Jorge Vicente Lopes da Silva Airton Moreira da Silva and Luciano Lauria Dib},
+Title = {Monoscopic photogrammetry to obtain 3D models by a mobile device: a method for making facial prostheses},
+
+[1]: https://www.elsevier.com/books/medical-modelling/bibb/978-1-78242-300-3 "Author = {Richard Bibb Dominic Eggbeer and Abby Paterson},
+Title = { Medical Modelling - The Application of Advanced Design and Rapid Prototyping Techniques in Medicine},"
+
+[24]: http://www.cancerimagingarchive.net/
+
+[46]: http://research.nesc.ac.uk/privacyguard
+
+[65]: https://quickhash-gui.org/
