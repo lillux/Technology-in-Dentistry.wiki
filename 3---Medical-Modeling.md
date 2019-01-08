@@ -65,8 +65,6 @@ of scanning devices.\
 The act of creating a model, modeling, can be separate in *organic
 modeling* and *geometrical modeling*.
 
-<img align="right" width="35" height="35" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/hr_cube_orga.JPG">
-
 ##### Organic modeling
 
 is used to create natural geometries with rounded or irregular shapes,
@@ -86,6 +84,8 @@ A consortium of companies operating in the field of three-dimensional
 modeling and in additive manufacturing is currently at work for the
 creation of a new standard format, the **.3MF** (*3D Manufacturing
 Format*) [@Reference143].
+
+<img align="right" width="100" height="100" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/hr_cube_orga.JPG">
 
 [R]{}[0.35]{} ![image](cube_geom){width="35.00000%"
 height="\textheight"}
