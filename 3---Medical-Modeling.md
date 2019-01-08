@@ -65,8 +65,7 @@ of scanning devices.\
 The act of creating a model, modeling, can be separate in *organic
 modeling* and *geometrical modeling*.
 
-[R]{}[0.35]{} ![image](hr_cube_orga){width="35.00000%"
-height="\textheight"}
+![image](https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/hr_cube_orga.JPG)
 
 ##### Organic modeling
 
