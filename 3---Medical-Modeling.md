@@ -473,38 +473,33 @@ the distance to be maintained by the object. During the creation of
 supports, a compromise must be sought between proximity to the object to
 be supported and ease in supports removal.
 
-![Supports in
-green[]{data-label="fig:Supports"}](Supports){width="50.00000%"
-height="\textheight"}
+<img align="right" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/Supports.JPG"
 
 ### Build Plate Adhesion
 
 The ***Build Plate Adhesion*** menu allows to generate contours or
 surfaces to facilitate the adhesion of the first layer to the plane.
 
+<img align="right" title="skirt" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/skirt.JPG">
+
 **Skirt** is simply an extrusion turn made around the perimeter of the
 model to be printed, without touching it; it serves to prime the
 extruder, to extrude the material before printing so that the nozzle is
 ready to start the first layer.
+
+<img align="right" title="brim" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/brim.JPG">
 
 **Brim** is a contour that joins to the edge of the first layer of the
 object. Its width can be adjusted and is an important help to keep the
 models sticking to the floor. It is also easy to remove and leaves
 virtually no marks on the model.
 
+<img align="right" title="raft" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/raft.JPG">
+
 **Raft** is a few layers thick grid, produced between the printing plate
 and the object. Raft improves the adhesion even on an irregular surface
 and allows a good distribution of heat to the model. Useful for printing
 materials that deform greatly due to the printing process.
-
-[0.3]{} ![*Build Plate
-Adesion*.[]{data-label="fig:Build Plate Adesion"}](skirt "fig:"){width="0.6\linewidth"}
-
-[0.3]{} ![*Build Plate
-Adesion*.[]{data-label="fig:Build Plate Adesion"}](brim "fig:"){width="0.6\linewidth"}
-
-[0.3]{} ![*Build Plate
-Adesion*.[]{data-label="fig:Build Plate Adesion"}](raft "fig:"){width="0.8\linewidth"}
 
 ### Fixes, Special Modes ed Experimental
 
