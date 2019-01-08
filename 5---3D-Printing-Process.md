@@ -1,6 +1,3 @@
-3D Printing Process
-===================
-
 3D printing, also called *rapid prototyping* or *additive
 manufacturing*, is a manufacturing technique that allows to obtain
 physical objects from digital models, through the creation of
