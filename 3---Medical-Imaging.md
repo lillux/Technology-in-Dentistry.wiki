@@ -1,10 +1,3 @@
----
-bibliography: './Documents/Tesi/latex_8_1_18/Bibliography/Bibliografia.bib'
----
-
- Medical Imaging {#Chapter2}
-================
-
 Radiology gave to the physician a look of the inside the human body
 without the need for surgery. Images diagnostics has evolved over time,
 with the introduction of new imaging tools, protocols and imaging
