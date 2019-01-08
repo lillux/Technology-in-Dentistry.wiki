@@ -65,7 +65,7 @@ of scanning devices.\
 The act of creating a model, modeling, can be separate in *organic
 modeling* and *geometrical modeling*.
 
-##### Organic modeling
+#### Organic modeling
 
 is used to create natural geometries with rounded or irregular shapes,
 such as animals, plants, stones, humans and organs. The model consists
@@ -74,7 +74,7 @@ of a surface made of polygonal faces, generally triangles, called
 resolution in the representation of details. Most of the models used in
 the medical field belong to this category, especially the models of
 parts of the human body.\
-<img align="right" width="200" height="200" title="cube made with organic modeling; a high number of mesh increases the resolution but complicates the modification of the volume shape." src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/hr_cube_orga.JPG">
+<img align="right" width="200" height="200" alt="cube made with organic modeling; a high number of mesh increases the resolution but complicates the modification of the volume shape." src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/hr_cube_orga.JPG">
 The most common format for store organic models is the **.STL**
 (*Stereolithography*, Standard Tasselation Language), which is a
 collection of triangular surfaces defined by the position of vertices in
@@ -88,10 +88,7 @@ Format*) [@Reference143].
 
 
 
-[R]{}[0.35]{} ![image](cube_geom){width="35.00000%"
-height="\textheight"}
-
-##### Geometrical modeling
+#### Geometrical modeling
 
 is used for the design of artificial parts, where the number of faces of
 the model must be optimized to simplify the design, the production and
