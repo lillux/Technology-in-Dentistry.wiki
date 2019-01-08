@@ -99,6 +99,8 @@ frequently presented.\
 CBCT scaning device use a lower slice-thickness than conventional CT,
 improving the representation of small details, as the endodontic canal.
 
+<img title="{A}: simplified scheme of a X-ray tube. The electric current heats the filament located at the cathode, leading to the release of electrons. The electrons are accelerated towards the anode by means of a voltage. The collision of electrons on the target leads to the production of X-rays, which are emitted through the exit window. The rays in other directions (dotted lines) are attenuated by the tube lining. {B}: we see the relationship between the X-Ray emitter and the detector, which are placed one in front of the other, and often joined by a C-arm. These two elements make a revolution around the region to be scanned, of an angle between 180 and 360 degrees. From Pauwels et al ref. [11]" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/cbct.jpg"  >
+
 ### Magnetic Resonance Imaging
 
 Magnetic Resonance Imaging (MRI) uses magnetic fields to orientate
