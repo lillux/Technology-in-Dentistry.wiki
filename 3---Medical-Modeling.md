@@ -480,26 +480,26 @@ be supported and ease in supports removal.
 The ***Build Plate Adhesion*** menu allows to generate contours or
 surfaces to facilitate the adhesion of the first layer to the plane.
 
-<img align="right" title="skirt" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/skirt.JPG">
-
 **Skirt** is simply an extrusion turn made around the perimeter of the
 model to be printed, without touching it; it serves to prime the
 extruder, to extrude the material before printing so that the nozzle is
 ready to start the first layer.
 
-<img align="right" title="brim" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/brim.JPG">
+<img width="50%" height="50%" title="skirt" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/skirt.JPG">
 
 **Brim** is a contour that joins to the edge of the first layer of the
 object. Its width can be adjusted and is an important help to keep the
 models sticking to the floor. It is also easy to remove and leaves
 virtually no marks on the model.
 
-<img align="right" title="raft" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/raft.JPG">
+<img align="right" title="brim" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/brim.JPG">
 
 **Raft** is a few layers thick grid, produced between the printing plate
 and the object. Raft improves the adhesion even on an irregular surface
 and allows a good distribution of heat to the model. Useful for printing
 materials that deform greatly due to the printing process.
+
+<img align="right" title="raft" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/raft.JPG">
 
 ### Fixes, Special Modes ed Experimental
 
