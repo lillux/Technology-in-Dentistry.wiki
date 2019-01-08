@@ -1,7 +1,7 @@
 In the current software landscape, there are various licenses that regulate software's intellectual property and describe their conditions of use and redistribution. Generally we distinguish software with commercial licenses and software with free licenses.\
-The idea of free software comes from _Richard Stallman_, MIT researcher, in 1983, with the aim of creating, distributing and maintaining free software that can be used by all the users \parencite{Reference57}, as opposed to software under commercial license that began to born in those years.\
-Stallman subsequently founded the _Free Software Foundation_ (FSF), which is a non-profit organization committed to pursuing the idea and principles of free software \parencite{Reference58}. The FSF also draws free licenses for copyright protection; free software is in fact a licensed software, which sets rules on its modification and redistribution that ensure that the software continues to be free.\
-There are several free licenses produced by the FSF \parencite{Reference59} and by other entities \parencite{Reference60}, the most common being the GPLv3 \parencite{Reference61}.\
+The idea of free software comes from _Richard Stallman_, MIT researcher, in 1983, with the aim of creating, distributing and maintaining free software that can be used by all the users [57], as opposed to software under commercial license that began to born in those years.\
+Stallman subsequently founded the _Free Software Foundation_ (FSF), which is a non-profit organization committed to pursuing the idea and principles of free software [58]. The FSF also draws free licenses for copyright protection; free software is in fact a licensed software, which sets rules on its modification and redistribution that ensure that the software continues to be free.\
+There are several free licenses produced by the FSF [59] and by other entities [60], the most common being the GPLv3 [61].\
 The use of GPL licenses guarantees that the software released will always be a free software, regardless of changes and redistribution. This is called _Copyleft_ and guarantees the freedom of users, opposing to the Copyright.\
 A free license is defined as such if it complies with the **four freedoms** described by the FSF:
 
@@ -14,8 +14,17 @@ Software that meets these requirements is called free software. \
 Free software is different from _open-source_ software, as in free software there is a strong reference to ethics and freedom of use, while open-source licenses focus on the accessibility of the source code, which is in any case a requirement of free software.
 
 ### Why to use free software?
-In this manuscript the use of free software is encouraged wherever possible, for the guaranteed freedoms and because it is considered appropriate to make this work widely available and reusable. Finding software at no cost facilitates, in our case, the exploration of alternative routes for the use of diagnostic images, while the _Rep-Rap_ project \parencite{Reference62} allow free use of the information regarding additive manufacturing instruments. \
+In this manuscript the use of free software is encouraged wherever possible, for the guaranteed freedoms and because it is considered appropriate to make this work widely available and reusable. Finding software at no cost facilitates, in our case, the exploration of alternative routes for the use of diagnostic images, while the _Rep-Rap_ project [62] allow free use of the information regarding additive manufacturing instruments. \
 The freedom to adapt existing hardware and software relieves the users from recreating basic functions, which are already tested in the existing tools, and allows them to focus on solving the specific problem.\
-In our case many open source software does not contain specific functions for dentistry, and some neither for the medical field in general. With the available source code however, it is possible to make changes or write new functions that allow a fast progression from idea to experimentation (for example \parencite{Reference63}, \parencite{Reference64}). This type of freedom is greatly reduced in commercial software, in which the integration of new functions is possible only by the software manufacturer. \
+In our case many open source software does not contain specific functions for dentistry, and some neither for the medical field in general. With the available source code however, it is possible to make changes or write new functions that allow a fast progression from idea to experimentation (for example [63], [64]). This type of freedom is greatly reduced in commercial software, in which the integration of new functions is possible only by the software manufacturer. \
 Open source software is also often supported by communities of users who contribute to the quality of software; anyone can review the source code to validate its security, and in the case of flaws, these can be often quickly fixed.\
 Free and open manuscripts are part of general knowledge, to help any user who needs them. They must therefore be preserved and expanded, to ensure that knowledge is not lost, and instead it is made more accessible to accelerate the general process of improvement to which the human beings boldly aims.
+
+[57]: https://www.gnu.org/gnu/initial-announcement.en.html
+[58]: https://www.fsf.org/about/what-is-free-software
+[59]: https://www.gnu.org/licenses/licenses.en.html
+[60]: https://www.gnu.org/licenses/license-list.html
+[61]: https://www.gnu.org/licenses/gpl.html
+[62]: https://reprap.org/wiki/RepRap
+[63]: https://github.com/patmo141/odc_public/wiki/Install-Easy
+[64]: https://github.com/cogitas3d/OrtogOnBlender
