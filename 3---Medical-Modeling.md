@@ -465,7 +465,7 @@ require little or no cooling during printing, to prevent *shrinkage*
 deformation.
 
 ### Support
-<img align="right" width="400" height="400" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/Supports.JPG">
+<img align="right" width="300" height="300" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/Supports.JPG">
 
 The menu ***Support*** gives the possibility to create supports for the
 suspended or strongly inclined areas of the model. Various parameters
