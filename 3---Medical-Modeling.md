@@ -398,7 +398,7 @@ be adjusted with appropriate tests, together with extrusion temperature
 and *jerk*.
 
 ### Speed
-<img align="right" height="100" width="100" title="Direct extruder" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/estrusore_diag.jpg">
+<img align="right" height="300" width="300" title="Direct extruder" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/estrusore_diag.jpg">
 
 The ***Speed*** menu allows you to set the print speed. You can adjust
 the print speed of the shell and infill separately, the speed of travels
@@ -414,7 +414,7 @@ preferred. Fast prints cause vibration of the structure and instability
 in the flow of material, for which test prints must be made to evaluate
 how the printer behaves at various speeds.
 
-[R]{} [0.4]{} ![image](bowden){width="40.00000%" height="\textheight"}
+<img align="right" height="300" width="300" title="Bowden extruder" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/bowden.png">
 
 The speed also depends on the inertia of moving parts, so having a few
 light moving parts would help to increase speed in printing operations.\
