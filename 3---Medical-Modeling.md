@@ -465,7 +465,6 @@ require little or no cooling during printing, to prevent *shrinkage*
 deformation.
 
 ### Support
-<img width="50% width" height="50% height" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/Supports.JPG">
 
 The menu ***Support*** gives the possibility to create supports for the
 suspended or strongly inclined areas of the model. Various parameters
@@ -473,6 +472,7 @@ can be adjusted on the quantity and shape of the supports, as well as
 the distance to be maintained by the object. During the creation of
 supports, a compromise must be sought between proximity to the object to
 be supported and ease in supports removal.
+<img width="50% width" height="50% height" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/Supports.JPG">
 
 ### Build Plate Adhesion
 
