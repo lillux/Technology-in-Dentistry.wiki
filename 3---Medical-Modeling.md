@@ -363,7 +363,7 @@ method in which the design of simple three-dimensional scaffolds can be
 performed [@Reference138].
 
 <img title="***Infill pattern***: *Grid*; from left to right, progressive ***Infill
-density***" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/numbers_grid_infillDens.png"
+density***" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/numbers_grid_infillDens.png">
 
 ### Material
 
