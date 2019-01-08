@@ -1,6 +1,3 @@
-3D Models from Medical Imaging {#Chapter4}
-==============================
-
 We present a use case, which shows how to derive a 3D model from a
 series of diagnostic images. The procedure here described is used to
 give an overview of the main functionalities of the software and the
