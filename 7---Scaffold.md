@@ -1,6 +1,3 @@
-Scaffold {#Chapter7}
-========
-
 The scaffolds are three-dimensional supports that provide cells with an
 environment in which adhere, differentiate and multiply. Tissue
 engineering and scaffolds have been developed with the aim of promoting
