@@ -66,7 +66,8 @@ The act of creating a model, modeling, can be separate in *organic
 modeling* and *geometrical modeling*.
 
 #### Organic modeling
-<img align="right" width="200" height="200" title="cube made with organic modeling; a high number of mesh increases the resolution but complicates the modification of the volume shape." src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/hr_cube_orga.JPG">
+<img align="right" width="200" height="200" title="cube made with organic modeling; a high number of mesh increases the resolution but complicates the modification of the volume shape." src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/hr_cube_orga.JPG">\
+
 Organic modeling is used to create natural geometries with rounded or irregular shapes,
 such as animals, plants, stones, humans and organs. The model consists
 of a surface made of polygonal faces, generally triangles, called
