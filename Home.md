@@ -1,4 +1,5 @@
 Here is a work based on my graduation thesis in Dentistry.
+LaTeX source code is in the repo.
 
 I will continue to add information from time to time, while studying about Rapid Prototyping, 3D Modeling and Dentistry.
 
