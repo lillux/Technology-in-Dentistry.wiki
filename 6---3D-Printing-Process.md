@@ -10,7 +10,7 @@ Additive Manufacturing Technologies
 
 Various printing techniques and many materials are available such as
 thermoplastic polymers, gypsum, paper, light-curing resins, metals,
-ceramics, gels and others [@Reference119], [@Reference120]. Each rapid
+ceramics, gels and others [119], [120]. Each rapid
 prototyping technique has special characteristics that adapt to the
 solution of specific problems. Therefore we will describe the main
 additive manufacturing techniques used in the dental field, and then we
@@ -18,9 +18,7 @@ will see their clinical implementation.
 
 ### Fused Deposition Modeling (FDM)
 
-[R]{} [0.4]{}
-
-![image](fdm_3d){width="40.00000%" height="\textheight"}
+<img title="FDM Printing process" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/fdm_3d.jpg>
 
 FDM printing, also known as *Fused Filament Fabrication* (FFF), consists
 of the deposition of a thermoplastic polymer, which is extruded through
@@ -266,3 +264,8 @@ the position of the nozzle with respect to the printing bed,
 facilitating the creation of a uniform and well spread first layer.
 After any adjustment with Babystep has been carried out, printing
 continues until the end.
+
+
+[119]: https://www.additively.com/en/learn-about/3d-printing-technologies
+[120]: https://www.3dhubs.com/guides/3d-printing/
+[]:
