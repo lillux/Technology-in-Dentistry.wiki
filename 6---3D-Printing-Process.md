@@ -30,12 +30,10 @@ specifications of the printer, up to few tens of microns.
 
 ### Stereolithography (SLA)
 
-[R]{} [0.37]{}
-
-![image](sla_3d){width="37.00000%" height="\textheight"}
+<img title="SLA Printing" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/sla_3d.jpeg>
 
 Stereolithography was the first additive manufacturing technique to be
-patented in 1984 by *Chuck Hull* [@Reference124]. This technology uses a
+patented in 1984 by *Chuck Hull* [124]. This technology uses a
 laser beam to locally polymerize resin following a computer defined 2D
 path, layer by layer until the designed 3D model is obtained. This type
 of printing is very precise and allows to print various types of resins
@@ -268,4 +266,4 @@ continues until the end.
 
 [119]: https://www.additively.com/en/learn-about/3d-printing-technologies
 [120]: https://www.3dhubs.com/guides/3d-printing/
-[]:
+[124]: https://patents.google.com/patent/US4575330A/en
