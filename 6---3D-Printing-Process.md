@@ -43,9 +43,7 @@ guides and other uses.
 
 ### Digital Light Processing (DLP)
 
-[R]{} [0.37]{}
-
-![image](clip){width="37.00000%" height="\textheight"}
+<img title="CLIP printing process" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/clip.jpg>
 
 DLP printing also uses resin polymerization layer by layer, but instead
 of a laser such as SLA, it uses *Digital Micromirror Device* (DMD, the
@@ -53,16 +51,14 @@ same technology as projectors) to create a polymerization mask that
 polymerizes the entire layer at once. This technique is very fast in
 objects production. The print resolution depends on the resolution of
 the projected light beam, but in general it is very close to that of
-SLA. A recent evolution of DLP printing is the CLIP [@Reference121],
-[@Reference122], which allows very fast production of high-resolution
+SLA. A recent evolution of DLP printing is the CLIP [121],
+[122], which allows very fast production of high-resolution
 structures. The CLIP technology was developed by the company Carbon Inc.
-[@Reference123].
+[123].
 
 ### Selective Laser Sintering (SLS)
 
-[R]{} [0.40]{}
-
-![image](sls-technology){width="40.00000%" height="\textheight"}
+<img title="SLS Printing" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/sls-technology.jpg>
 
 SLS printers use a high power laser to sinter particles of polymers,
 metals and ceramics. The resolution is in the order of few tens of
@@ -73,9 +69,7 @@ to use it in the prosthetic, implantology and surgical fields.
 
 ### Material jetting (InkJet - PolyJet)
 
-[R]{} [0.5]{}
-
-![image](3-mj-schematic){width="50.00000%" height="\textheight"}
+<img title="Material Jetting printing process" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/3-mj-schematic.png>
 
 The Material-jet printer uses a printing head that moves on the printing
 surface depositing the material, which is then light-cured by a UV
@@ -86,7 +80,7 @@ characteristics, where for example there are both rigid and elastic
 areas in a single structure. In addition, printing multiple materials at
 the same time allows to print objects with a wide variety of colors.
 Printing is also very precise, because the layer of material deposited
-at each passage is very thin (in the order of ).
+at each passage is very thin (in the order of 20μm).
 
 Start the printing process
 --------------------------
@@ -103,7 +97,7 @@ submitted to the printer in various ways.
 It consists of connecting the printer motherboard to the PC via a USB
 cable. It has the advantage of being a fast method and allows the
 control of the printer from the graphic interface of the software
-installed on the PC [@Reference2].\
+installed on the PC [2].\
 A big disadvantage is the fact that the PC must necessarily be turned on
 throughout the printing process, and that any system crashes can stop
 printing suddenly and with little chance of recovery.
@@ -124,7 +118,7 @@ that phase.
 
 ### Printing via Web Interface
 
-More advanced motherboards, such as open-source *Duet3D* [@Reference3],
+More advanced motherboards, such as open-source *Duet3D* [3],
 have the ability to connect to the Internet and allow printer control
 through the browser. This type of control greatly increases the
 flexibility of the printer, which can also be monitored while you are
@@ -139,7 +133,7 @@ real-time video monitoring, saving the videos for later analysis or for
 the next projection for educational purposes.\
 OctoPi is an open source operative system (OS) basen on Raspbian that
 can be used in small controlling board as the Raspberry Pi
-[@Reference148]. OctoPi enable an high level of control of the printer,
+[148]. OctoPi enable an high level of control of the printer,
 with video monitoring capabilities and web interface. It is compatible
 with almost every printer regardless of the control board used.
 
@@ -179,8 +173,8 @@ of the printer components:
     fraction of rotation will not be performed until the number of
     pulses necessary to give sufficient torque to the motion is
     accumulated.\
-    To note, from StackExchange answer of the user cmm [@Reference149]
-    on ref. [@Reference6]:
+    To note, from StackExchange answer of the user cmm [149]
+    on ref. [6]:
 
     A stepper motor torque-vs-position-error curve is like a sin curve.
     There is zero torque at zero displacement, and maximum torque at one
@@ -193,9 +187,9 @@ of the printer components:
     At the end of the story, high microstepping gives a smoother
     movement to the stepper given the higher movement resolution, and it
     need exact the same torque per angle as a low microstepping
-    [@Reference150]. At high microstepping the temperature of the
+    [150]. At high microstepping the temperature of the
     stepper driver have to be assessed, especially if the electric
-    current flowing through the stepper is high [@Reference151].
+    current flowing through the stepper is high [151].
 
 -   For axes with belt drive and pulleys (generally X and Y):
 
@@ -206,7 +200,7 @@ of the printer components:
     -   steps / mm = (step / rev \* microstep) / (belt pitch in mm \*
         number of teeth of the pulley)
 
--   For axes with leadscrew transmission (generally Z) [@Reference51]:
+-   For axes with leadscrew transmission (generally Z) [51]:
 
     -   Screw pitch in mm
 
@@ -234,7 +228,7 @@ screws, or in an automated manner. Automated leveling (*Auto Bed
 Leveling*) is performed with the aid of one or more sensors that allow
 the printer to define the printing bed position in the space. Any
 inclination of the bed is then compensated by the motion of the extruder
-on the Z axis [@Reference7], [@Reference8]. The bed leveling must be
+on the Z axis [7], [8]. The bed leveling must be
 carried out with the extruder and printing bed at the working
 temperature to take into account the deformation of the components at
 high temperatures.\
@@ -243,9 +237,9 @@ the bed probing, the machine reports a matrix with the data relating to
 the operation just carried out. This data can be used to get a better
 understanding of the bed’s inclination, and help us adjust the bed and
 choose the best area to print a model. Data can be plotted thanks to
-scripts on websites [@Reference9]. The Duet3D card also allows the
+scripts on websites [9]. The Duet3D card also allows the
 display of the printing bed *heatmap* directly from the web interface
-[@Reference10].
+[10].
 
 Print
 -----
@@ -255,7 +249,7 @@ process begins. The use of brim is recommended to prime the extruder and
 to increase the adhesion of the object to the bed.\
 To obtain a fine adjustment of the first layer there are some firmware
 (Marlin, RepRap firmware) that offer the *BabyStep* option (in Marlin
-*Babystepping*); it gives the possibility, during printing, to send real
+*Babystepping*, [152]); it gives the possibility, during printing, to send real
 time axes position adjustments. The Babystep is very useful during first
 layer printing, because it gives us the possibility to precisely adjust
 the position of the nozzle with respect to the printing bed,
@@ -267,3 +261,23 @@ continues until the end.
 [119]: https://www.additively.com/en/learn-about/3d-printing-technologies
 [120]: https://www.3dhubs.com/guides/3d-printing/
 [124]: https://patents.google.com/patent/US4575330A/en
+[121]: https://www.nature.com/articles/nmat1617
+[122]: https://science.sciencemag.org/content/347/6228/1349
+[123]: https://www.carbon3d.com/
+[2]: https://www.repetier.com/
+[3]: https://duet3d.dozuki.com/
+[148]: https://octoprint.org/download/
+[149]: https://3dprinting.stackexchange.com/users/2082/cmm
+[6]: https://3dprinting.stackexchange.com/questions/134/what-are-the-benefits-to-using-128x-microstepping-drivers-on-the-x-and-y-axis-of?newreg=112ccf60fcd34fb7a77aa8a0ade17cdd
+[150]: https://duet3d.dozuki.com/Wiki/Choosing_and_connecting_stepper_motors#Section_Holding_torque
+[151]: http://blog.think3dprint3d.com/2016/07/duetwifi-thermal-testing.html
+[51]: https://www.linearmotiontips.com/common-ball-screw-terms-explained/
+[7]: http://marlinfw.org/docs/features/auto_bed_leveling.html
+[8]: http://marlinfw.org/docs/gcode/G029-abl.html
+[9]: http://lokspace.eu/3d-printer-auto-bed-leveling-mesh-visualizer/
+[10]: https://duet3d.dozuki.com/Wiki/Using_mesh_bed_compensation#Section_Probe_the_bed
+[152]: http://marlinfw.org/docs/gcode/M290.html
+
+
+
+
