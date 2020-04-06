@@ -329,8 +329,7 @@ explore the properties of the dental resins.
 
 Ebert printed zirconia crowns with a custom printer using the ink-jet
 technique. To make the crown, a zirconia-containing solution was
-deposited layer by layer to form the product, which was then sintered
-\[fig:zircon\_crown\]. This study has shown that zirconia crowns with
+deposited layer by layer to form the product, which was then sintered. This study has shown that zirconia crowns with
 good mechanical properties and precision for clinical use can be
 achieved by means of an additive ink-jet manufacturing process
 [106].\
@@ -358,7 +357,7 @@ provisional total prostheses through a digital protocol that provides
 optical scanning, digital diagnostic waxing of the prosthesis, printing
 of the prosthetic base and respective dental arch in separate phases,
 with resins of color and suitable characteristics; finally the union of
-arch and prosthetic base is achieved \[fig:separ\_full\_prot\]. The
+arch and prosthetic base is achieved. The
 study has not tested its use on the patient and there are no further
 reports of the clinical performance of total provisional removable
 prostheses made with this procedure and these materials. This concept
@@ -390,7 +389,7 @@ radiography and plaster models, especially if the treatment involves a
 surgical phase.\
 Digital orthodontic therapy can use the ability to print custom brackets
 [115] and surgical guides for the insertion of orthodontic
-implants [116] \[fig:stent\_miniscrew\]. 3D printing also
+implants [116]. 3D printing also
 facilitates the production of guides for brackets positioning in the
 patient [127], which favor a fast and precise positioning of
 the brackets, and the design and manufacturing of personalized auxiliary
