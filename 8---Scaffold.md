@@ -166,10 +166,11 @@ infill to manage the parameters of the scaffold [@Reference138].
         corresponds to lines parallel to the X axis. The angles that we
         insert will be repeated throughout the height of the object (**Z
         axis**). To create layers perpendicular to each other use
-        \[0.90\].// We can also create multiple layers in a row with the
+        \[0.90\].\
+        We can also create multiple layers in a row with the
         same angle; for example \[0,0,90,90\] it will give us two layers
         parallel to the Y axis and two layers perpendicular to the same
-        axis, which will be repeated until the object is completed.
+        axis, which will be repeated until the object is completed.\
         Enter a greater number of consecutive layers oriented in the
         same way allows the regulation of the pore size on the Z axis;
         moreover it allows to have a greater interconnection between the
@@ -184,28 +185,16 @@ infill to manage the parameters of the scaffold [@Reference138].
         the infill density is doubled, in case of *Gradual Infill Step*.
 
 The regulation of these parameters allows us to control the geometry of
-the infill and therefore of the scaffold \[fig:mini\_cube\_full\]. The
+the infill and therefore of the scaffold. The
 width of each line (*Line Width*) is dependent on the diameter of the
 nozzle, and is an important parameter to consider during the design.
 *Brim* or *Raft* can be used to ensure the adhesion of the object to the
 bed during printing. With the same technique described here it is
-possible to obtain scaffolds starting from anatomical models
-\[fig:scaffo\_mandibola\].
+possible to obtain scaffolds starting from anatomical models.
 
-![**Scaffold in Cura**, *Layer View*. Cube 20mm per side. **A**: front
-view; **B**: top view; **C** e **D**: scaffold printed in PLA. **Layer
-Height**: 0.2mm **Layer Width**: 0.37mm **Nozzle diameter**: 0.4mm
-**Infill Line Directions**:
-\[0,0,0,0,0,0,60,60,60,60,60,60,60,120,120,120,120,120,120,120\] **Line
-Infill Distances**:
-.[]{data-label="fig:mini_cube_full"}](mini_cube_full){width="90.00000%"}
+<img title="Scaffold in Cura, Layer View. Cube 20mm per side. A: front view; B: top view; C e D: scaffold printed in PLA. Layer Height: 0.2mm. Layer Width: 0.37mm. Nozzle diameter: 0.4mm. Infill Line Directions:\[0,0,0,0,0,0,60,60,60,60,60,60,60,120,120,120,120,120,120,120\]. Line Infill Distances: 1.52mm." src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/mini_cube_full.png>
 
-![Scaffold obtained from a partial model of a mandible. **Layer
-Height**: 0.2mm **Layer Width**: 0.37mm **Nozzle diametre**: 0.4mm
-**Infill Line Directions**: \[0,0,0,90,90,90\] **Line Infill
-Distances**:
-0.8mm[]{data-label="fig:scaffo_mandibola"}](scaffo_mandibola){width="90.00000%"}
-
+<img title="Scaffold obtained from a partial model of a mandible. Layer Height: 0.2mm. Layer Width: 0.37mm. Nozzle diametre: 0.4mm. Infill Line Directions: \[0,0,0,90,90,90\]. Line Infill Distances:0.8mm" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/scaffo_mandibola.png>
 
 [128]: https://www.sciencedirect.com/science/article/pii/S136970211170058X
 [129]: https://www.ncbi.nlm.nih.gov/pubmed/25139362
@@ -217,4 +206,4 @@ Distances**:
 [133]: https://aip.scitation.org/doi/abs/10.1063/1.5001642
 [134]: https://www.ncbi.nlm.nih.gov/pubmed/26124215
 [135]: https://www.ncbi.nlm.nih.gov/pubmed/24295512
-
+[138]: https://www.sciencedirect.com/science/article/pii/S0142961201002320
