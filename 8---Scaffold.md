@@ -53,7 +53,7 @@ these limitations, trying to provide an optimal solution to these
 problems and to increase the predictability of the regenerative
 treatment. The introduction of additive manufacturing has made it
 possible to have greater control over the scaffold architecture, leading
-to encouraging results [136], [137].\
+to encouraging results [136], [137].
 
 <img title="Scaffold for periodontal regeneration developed by *Rasperini et al*
 [134]." src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/scaf_paro.jpg>
