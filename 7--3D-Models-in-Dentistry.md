@@ -401,9 +401,9 @@ Intraoral scans at time intervals were performed and compared in MeshLab
 to verify the orthodontic movement of the teeth; the post treatment
 retention splint was also virtually designed and 3D printed. 
 
-<img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/design_brackt.jpg width=350> <img align="right" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/printd_brackt.jpg width=350>
+<img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/design_brackt.jpg width=330> <img align="right" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/printd_brackt.jpg width=330>
 
-<img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/working_brackt.jpg width= 350> <img align="right" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/stent_miniscrew.jpg width=350>
+<img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/working_brackt.jpg width= 330> <img align="right" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/stent_miniscrew.jpg width=330>
 
 
 
