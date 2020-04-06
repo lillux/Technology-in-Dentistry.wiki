@@ -357,13 +357,13 @@ provisional total prostheses through a digital protocol that provides
 optical scanning, digital diagnostic waxing of the prosthesis, printing
 of the prosthetic base and respective dental arch in separate phases,
 with resins of color and suitable characteristics; finally the union of
-arch and prosthetic base is achieved. The
-study has not tested its use on the patient and there are no further
+arch and prosthetic base is achieved. The study has not tested its use on the patient and there are no further
 reports of the clinical performance of total provisional removable
 prostheses made with this procedure and these materials. This concept
 could be explored, evaluating the accuracy compared to the other
 available manufacturing methods and the duration of the prosthesis over
-time, both from the perspective of the color and wear of the resin.\ 
+time, both from the perspective of the color and wear of the resin.\
+
 The available data on digital treatment planning techniques and the use
 of additive manufacturing technologies show promising prospects in
 dentistry, both for the production of temporaries [125] and of
@@ -401,10 +401,10 @@ Intraoral scans at time intervals were performed and compared in MeshLab
 to verify the orthodontic movement of the teeth; the post treatment
 retention splint was also virtually designed and 3D printed.
 
-<img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/design_brackt.jpg width=450> <img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/printd_brackt.jpg width=450>
+<img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/design_brackt.jpg width=400> <img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/printd_brackt.jpg width=400>
 
 
-<img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/working_brackt.jpg width= 450> <img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/stent_miniscrew.jpg width=450>
+<img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/working_brackt.jpg width= 400> <img align="left" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/stent_miniscrew.jpg width=400>
 
 This was a test study with *edgewise* brackets printed with
 light-curable resin; the authors suggested the possibility of revising
