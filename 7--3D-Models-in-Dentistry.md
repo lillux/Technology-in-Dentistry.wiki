@@ -6,15 +6,13 @@ those are of great value for the clinical researcher, thanks to the
 retrievable amount of data.\
 The fields of application are many and embrace the surgical disciplines,
 education and dental procedures such as implantology, prosthetics and
-conservative dentistry [@Reference103]. We will discuss some of the most
+conservative dentistry [103]. We will discuss some of the most
 relevant implementations of the procedures we have described.
 
 Education
 ---------
 
-[R]{} [0.4]{}
-
-![image](mandi_molar){width="40.00000%" height="\textheight"}
+<img align="right" title="Printed 3D model obtained from a CBCT. It shows the third and second molar and the inferior alveolar nerve. From Lambrecht et al [69]." src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/mandi_molar.jpg>
 
 The training path of the dentist and medical doctor is a combination of
 theoretical lessons and practical activities, aimed at providing
@@ -23,7 +21,7 @@ student has to develop manual skills to perform interventions on the
 patient. In addition, every student in the medical field studies the
 *human anatomy*, and if once cadavers dissection were what provided the
 students with a practical learning context, now few institutes offer
-this possibility [@Reference67].\
+this possibility [67].\
 With the decrease in the use of cadavers, the use of plastic replicas of
 parts of the body has increased as a practical complement to the
 learning of anatomy. Several authors have recently begun to explore the
@@ -31,31 +29,30 @@ possibilities offered by modern medical modeling and 3D printing
 techniques in the field of medical training.\
 Anatomical models for the study of anatomy and for the explanation of
 operative procedures have been produced both in the medical and dental
-field [@Reference66], [@Reference70]. Heng [@Reference67] evaluated the
+field [66], [70]. Heng [67] evaluated the
 short-term improvement in an anatomical knowledge test for students,
 where 3D printed heart models and real cadaver hearts were used. He
 found a positive outcome in evaluating the experience with 3D models.
-Lambrecht [@Reference69] produced models for oral surgery training by
+Lambrecht [69] produced models for oral surgery training by
 means of a stereolithographic printer (SLA), to facilitate students to
-learn complex surgical procedures \[fig: mandi\_molar\].
+learn complex surgical procedures.
 
-![Models representing cavity preparation geometry. From *Soares et al*
-[@Reference71][]{data-label="fig:cavity_prep"}](cavity_prep){width="80.00000%"
-height="\textheight"}
+<img title="Models representing cavity preparation geometry. From Soares et al
+[71]" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/cavity_prep.jpg>
 
-Soares et al [@Reference71] produced models of teeth to instruct
+Soares et al [71] produced models of teeth to instruct
 students on cavity preparation techniques \[fig: cavity\_prep\]. Other
 authors realized 3D models as practical support for preclinical courses,
-for example Kroger et al [@Reference72] created models to train on
-caries removals and provisional prosthesis; Reymus et al [@Reference73]
+for example Kroger et al [72] created models to train on
+caries removals and provisional prosthesis; Reymus et al [73]
 printed replicas of teeth with endodontic cavities to simulate
 endodontic preparation. The common outcome of these studies was the
 overall positive evaluation of the 3D printed models by both the
 students and the teachers. 3D printers are also welcomed by students and
-university staff, as documented by Walker [@Reference74].\
+university staff, as documented by Walker [74].\
 There are already several online libraries in which anatomical models
-can be found, such as the one provided by the *NIH* [@Reference75] and
-the one on the website *Embodi3d* [@Reference76]. Moreover, the
+can be found, such as the one provided by the *NIH* [75] and
+the one on the website *Embodi3d* [76]. Moreover, the
 possibilities offered by the described workflow allow to create original
 anatomical models of complex cases or special procedures at reduced
 cost. The initial effort in software learning is offset by the range of
@@ -74,13 +71,13 @@ the aim of providing the surgeon with a real reference to plan the
 intervention.\
 Models that replicate the anatomy of the region to be operated have been
 created for different surgeries, from vascular surgery to orthopedic
-surgery. The *Medical Modeling* book by Bibbs et al [@Reference1]
+surgery. The *Medical Modeling* book by Bibbs et al [1]
 collects a series of interesting clinical, surgical, dental and research
 cases that show the use of medical modeling and rapid prototyping
 techniques. The surgeon can simulate on the models the execution of the
 osteotomies, simulate the new arrangement of the bone segments and
-create surgical guides as an aid to the surgery [@Reference77],
-[@Reference78].
+create surgical guides as an aid to the surgery [77],
+[78].
 
 ![3D printed model for surgical planning. **a**: Landmark and osteotomy
 lines on the 3D model (front view).**b**: side view. **c**: Surgical
@@ -493,3 +490,20 @@ n15 surgical knife. **c**: vertical corticotomies made with
 piezoelectric instrument. **d**: wound sutures. **e**: transparent
 orthodontic appliance after surgery. From *Cassetta et al*
 [@Reference114].[]{data-label="fig:guide"}](guide){width="90.00000%"}
+
+
+[103]: https://www.ncbi.nlm.nih.gov/pubmed/26657435
+[69]: https://www.ncbi.nlm.nih.gov/pubmed/20851573
+[67]: https://anatomypubs.onlinelibrary.wiley.com/doi/abs/10.1002/ase.1573
+[66]: https://www.ncbi.nlm.nih.gov/pubmed/26106016
+[70]: https://onlinelibrary.wiley.com/doi/abs/10.1002/j.0022-0337.2004.68.1.tb03737.x
+[71]: https://www.ncbi.nlm.nih.gov/pubmed/23486902
+[72]: https://www.ncbi.nlm.nih.gov/pubmed/27470072
+[73]: https://www.ncbi.nlm.nih.gov/pubmed/29900562
+[74]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5234447/
+[75]: https://3dprint.nih.gov/
+[76]: https://www.embodi3d.com/files/
+[77]: https://www.ncbi.nlm.nih.gov/pubmed/26106998
+[78]: https://www.ncbi.nlm.nih.gov/pubmed/17667659
+[1]: https://www.elsevier.com/books/medical-modelling/bibb/978-1-78242-300-3
+
