@@ -18,7 +18,7 @@ The introduction of additive manufacturing techniques in the production
 of scaffolds has brought novelty in the materials used and combinations
 of these, and has made possible the exploration of complex designs. The
 scaffolds can be made of biological polymers, synthetic polymers,
-ceramic materials and combinations of these [@Reference128].\
+ceramic materials and combinations of these [128].\
 To promote cell survival, the spread of cells and nutrients and the
 removal of metabolites and waste products must be facilitated by the
 scaffold structure. The *porosity* of the scaffold is therefore a
@@ -27,7 +27,7 @@ describes how the porosities are connected each other inside the
 volume’s boundary). Growth factors and regulatory proteins of cell
 adhesion can be integrated into scaffolds, to facilitate cell
 distribution and regulate it in the case of *multiphase scaffolds*
-[@Reference129]. The scaffold must also be resorbable, and the rate of
+[129]. The scaffold must also be resorbable, and the rate of
 resorption must be in accordance with the regeneration rate of the
 tissue to be repaired; the goal of the scaffolds is indeed to stimulate
 the complete regeneration of the tissue, with the total resorption of
@@ -46,27 +46,26 @@ However, the porosity of these materials is not tunable, because it
 depends on the aggregation that is randomly created during the formation
 of the blood clot. The resulting clot is also unstable and unsuitable to
 support mechanical loads during the early consolidation steps
-[@Reference131]. The rate of resorption of some of these materials is
+[131]. The rate of resorption of some of these materials is
 slow and they often stay in the site for a long time.\
 The use of three-dimensional scaffolds has therefore tried to overcome
 these limitations, trying to provide an optimal solution to these
 problems and to increase the predictability of the regenerative
 treatment. The introduction of additive manufacturing has made it
 possible to have greater control over the scaffold architecture, leading
-to encouraging results [@Reference136], [@Reference137].\
+to encouraging results [136], [137].\
 
-![Scaffold for periodontal regeneration developed by *Rasperini et al*
-[@Reference134].[]{data-label="fig:scaf_paro"}](scaf_paro){width="60.00000%"}
+<img title="Scaffold for periodontal regeneration developed by *Rasperini et al*
+[134]." src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/scaf_paro.jpg>
 
-Structures in OCT (*octacalcium phosphate*) are * textbf
-[ostoinductive]{}*, that is, they stimulate the cells already in the
-damaged site to osteoblastic differentiation [@Reference130].
+Structures in OCT (*octacalcium phosphate*) are *ostoinductive*, that is, they stimulate the cells already in the
+damaged site to osteoblastic differentiation [130].
 Osteoinduction is also a property of a composite scaffold made of
-polycaprolactone and decellularized bone [@Reference132]. A bioactive
+polycaprolactone and decellularized bone [132]. A bioactive
 hydrogel composed of alginate, gelatin and OCT (56, 14, 30 wt%,
 respectively) containing Vancomycin or Doxorubicin was tested in order
 to realize scaffolds with *antibacterial* and *antitumorals* properties,
-with interesting results [@Reference133].\
+with interesting results [133].\
 Lastly, there are promising recent attempts to realize three-dimensional
 scaffolds for the periodontal ligament regeneration. The periodontal
 regeneration requires reconstitution of alveolar bone, periodontal
@@ -78,52 +77,40 @@ the tissue to regenerate, such as the guides to direct the regeneration
 of spatially oriented periodontal fibers.\
 Several authors have made this type of scaffold, and in one case this
 was tested clinically on the patient; the scaffold was removed after 13
-months due to its exposure in the oral cavity \[fig:scaf\_paro\]. The
+months due to its exposure in the oral cavity. The
 slow resorption of the scaffold material and its reduced porosity have
 been pointed out to be primarily responsible for the scaffold failure
-[@Reference134].\
+[134].\
 
-[0.5]{} ![**Left**: *triphase scaffold* for periodontal regeneration
-with growth factors loaded mircrospheres ***Phase A***: scaffold for
-root cement regeneration; ***Phase B***: scaffold for periodontal
-ligament regeneration; ***Phase C***: scaffold for alveolar bone
-regeneration. **Right**: hystology of the scaffold seeded with DPSC
-(*Dental Pulp Stem Cell*). ***First row*** microspheres loaded with
-growth factors; ***second row*** empty mocrospheres. DPSC in green
-(*Dental SialoPhospho Proteine*, stain mineralized regions), *collagen
-type I* in red, resembling the periodontal ligament. Bar = . From *Lee
-et al*
-[@Reference135].[]{data-label="fig:scaffold_trifase"}](trifase "fig:"){width="\linewidth"}
-\[fig:trifase\]
-
-[0.5]{} ![**Left**: *triphase scaffold* for periodontal regeneration
-with growth factors loaded mircrospheres ***Phase A***: scaffold for
-root cement regeneration; ***Phase B***: scaffold for periodontal
-ligament regeneration; ***Phase C***: scaffold for alveolar bone
-regeneration. **Right**: hystology of the scaffold seeded with DPSC
-(*Dental Pulp Stem Cell*). ***First row*** microspheres loaded with
-growth factors; ***second row*** empty mocrospheres. DPSC in green
-(*Dental SialoPhospho Proteine*, stain mineralized regions), *collagen
-type I* in red, resembling the periodontal ligament. Bar = . From *Lee
-et al*
-[@Reference135].[]{data-label="fig:scaffold_trifase"}](histo "fig:"){width="\linewidth"}
-\[fig:histo\]
+<img align="left" title="Left: triphase scaffold for periodontal regeneration
+with growth factors loaded microspheres. Phase A: scaffold for
+root cement regeneration. Phase B: scaffold for periodontal
+ligament regeneration. Phase C: scaffold for alveolar bone
+regeneration. Right: hystology of the scaffold seeded with DPSC
+(Dental Pulp Stem Cell). First row: microspheres loaded with
+growth factors. Second Row: empty mocrospheres. DPSC in green
+(Dental SialoPhosphoProtein, stain mineralized regions), collagen
+type I in red, resembling the periodontal ligament. Bar = 200um . From Lee
+et al [135]" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/trifase.jpg> <img align="right" title="Right: hystology of the scaffold seeded with DPSC
+(Dental Pulp Stem Cell). First row: microspheres loaded with
+growth factors. Second Row: empty mocrospheres. DPSC in green
+(Dental SialoPhosphoProtein, stain mineralized regions), collagen
+type I in red, resembling the periodontal ligament. Bar = 200um . From Lee
+et al [135]" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/histo.jpg>
 
 An interesting design for the regeneration of the periodontal complex
-was made by Lee [@Reference135]. The author created a PCL-HA structure
+was made by Lee [135]. The author created a PCL-HA structure
 with differential porosity and enriched it with *microspheres*
 containing 3 different growth factors, one for each region to be
 regenerated: **BMP2** (bone morphogenetic protein 2) for the alveolar
 bone, **CTGF** (connective tissue growth factor) for the periodontal
-ligament and **Amelogenin** for the root cement
-\[fig:scaffold\_trifase\].\
+ligament and **Amelogenin** for the root cement.\
 Then, *dental pulp stem cells* (DPSC) were seeded on the scaffold. The
 construct thus created was then implanted subcutaneously in guinea pigs
 and retrieved after 6 weeks. The histology showed the presence of
 mineralized tissue and oriented and ordered collagen fibers that connect
 the newly formed cement to the newly formed bone, in an arrangement
-similar to that of the periodontal ligament (*Sharpey fibers*)
-\[fig:scaffold\_trifase\].
+similar to that of the periodontal ligament (*Sharpey fibers*).
 
 Scaffold design
 ---------------
@@ -229,3 +216,16 @@ Height**: 0.2mm **Layer Width**: 0.37mm **Nozzle diametre**: 0.4mm
 **Infill Line Directions**: \[0,0,0,90,90,90\] **Line Infill
 Distances**:
 0.8mm[]{data-label="fig:scaffo_mandibola"}](scaffo_mandibola){width="90.00000%"}
+
+
+[128]: https://www.sciencedirect.com/science/article/pii/S136970211170058X
+[129]: https://www.ncbi.nlm.nih.gov/pubmed/25139362
+[131]: https://www.wiley.com/en-us/Clinical+Periodontology+and+Implant+Dentistry%2C+2+Volume+Set%2C+6th+Edition-p-9780470672488
+[136]: https://www.ncbi.nlm.nih.gov/pubmed/23161993
+[137]: https://www.ncbi.nlm.nih.gov/pubmed/26857350
+[130]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4459096/
+[132]: https://www.ncbi.nlm.nih.gov/pubmed/27942578
+[133]: https://aip.scitation.org/doi/abs/10.1063/1.5001642
+[134]: https://www.ncbi.nlm.nih.gov/pubmed/26124215
+[135]: https://www.ncbi.nlm.nih.gov/pubmed/24295512
+
