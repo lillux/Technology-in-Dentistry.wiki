@@ -172,8 +172,8 @@ scan of the arches, the design and manufacture of the guide.
 In the field of implantology, the authors described anatomical shaped
 implants to be inserted in post-extraction alveolus (Root Analog Implant - RAI). These implants are made with CAD/CAM techniques of additive or
 subtractive manufacturing (milling), and replicate the morphology of the
-dental element to be replaced.\The anatomy of the alveolus can be
-obtained through the use of a CBCT scan or with the optical scan of the
+dental element to be replaced.\
+The anatomy of the alveolus can be obtained through the use of a CBCT scan or with the optical scan of the
 extracted tooth root. The optical scan requires operating in two steps,
 the dentist needs to extract the tooth to scan it, create the digital
 model, print the implant and reopen the surgical site to insert it. The
