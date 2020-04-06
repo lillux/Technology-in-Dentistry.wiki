@@ -41,7 +41,7 @@ learn complex surgical procedures.
 [71]" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/cavity_prep.jpg>
 
 Soares et al [71] produced models of teeth to instruct
-students on cavity preparation techniques \[fig: cavity\_prep\]. Other
+students on cavity preparation techniques. Other
 authors realized 3D models as practical support for preclinical courses,
 for example Kroger et al [72] created models to train on
 caries removals and provisional prosthesis; Reymus et al [73]
@@ -84,9 +84,9 @@ create surgical guides as an aid to the surgery [77],
 Wang [109] reported the use of 3D models to plan mandibular
 orthognathic surgery and for surgical guides manufacturing, noting
 greater speed and precision in the execution of the osteotomy and
-positioning of the bone segments \[fig:train\_model\].\
+positioning of the bone segments.\
 The Blender *OrtogOnBlender* plugin [64], [79] helps
-the planning of *orthognathic surgery* \[fig:ortogon1\], facilitating
+the planning of *orthognathic surgery*, facilitating
 the simulation of osteotomies and allowing to evaluate the consequences
 of bone mobilization on the patient’s face. The patient’s face can be
 scanned or detected with a series of photographs; OrtogOnBlender allows
@@ -136,8 +136,8 @@ Digital dentistry and 3D printing
 Digital imaging is fundamental in implantology for bone evaluation and
 implant site selection, while modeling and rapid prototyping techniques
 allow to quickly create customized surgical guides, which can be
-sterilized and used for the insertion of the implants [83]. As
-shown by literature analysis, the surgical guide allows to operate with
+sterilized and used for the insertion of the implants [83].\
+As shown by literature analysis, the surgical guide allows to operate with
 greater precision than the manual insertion procedures. Van Assche
 [105] carried out a literature review, giving indications on
 the use of surgical guides in implantology. The position of the implant
@@ -159,7 +159,7 @@ guides, he found lower errors. The greatest precision is attributed to
 some measures, such as the use of extraoral references for correct
 anatomical positioning, the combined use of CT scans and optical scans
 in positioning procedures, and intraoral fixation of the guide with mini
-implants \[fig:Beretta\].\
+implants.\
 According to the analyzed reports the use of the surgical guides is a
 valid aid to the implant insertion procedures, keeping in mind an
 adequate margin of error of at least 2mm from sensitive areas
@@ -172,7 +172,7 @@ scan of the arches, the design and manufacture of the guide.
 In the field of implantology, the authors described anatomical shaped
 implants to be inserted in post-extraction alveolus (Root Analog Implant - RAI). These implants are made with CAD/CAM techniques of additive or
 subtractive manufacturing (milling), and replicate the morphology of the
-dental element to be replaced. The anatomy of the alveolus can be
+dental element to be replaced.\The anatomy of the alveolus can be
 obtained through the use of a CBCT scan or with the optical scan of the
 extracted tooth root. The optical scan requires operating in two steps,
 the dentist needs to extract the tooth to scan it, create the digital
@@ -188,7 +188,7 @@ alveolus. C: intraoral view of the RAI. From Mangano et al
 Mangano [84] used CBCT reconstructions to make the customized
 implants by means of DLMF (*Direct Laser Metal Forming*) printing
 technology, which uses a laser to sinter titanium particle at layers
-height of 0.2 mm \[fig:mangano\_implant\]. Final ceramic crown was
+height of 0.2 mm. Final ceramic crown was
 inserted on the RAI and the maintenance of peri-implant tissues was
 noted at the annual inspection. Mangano [85] then performed a
 study of 15 patients, using root analog implants. Although further
@@ -204,7 +204,7 @@ scanner, and the obtained digital model was slightly reduced in the
 diameter of the vestibular and lingual regions (between 0.1 and 0.3 mm)
 to limit the risk of fracture of the alveolar corticals. The implant was
 then produced in zirconia using a CAD-CAM milling machine and implanted
-in the alveolus \[fig:bioimplant\]. Primary stability was optimal,
+in the alveolus. Primary stability was optimal,
 thanks to the use of interdental macroretention. At the 2 year follow-up
 there were no signs of bone resorption or gingival retraction, sign of a
 correct distribution of stress on the alveolus wall.
@@ -240,7 +240,7 @@ with a positive result.
 
 Moin [89] used the Digital Light Processing (DLP) additive
 manufacturing technique to realize a zirconia replica of a dental
-element \[fig:moin\_dlp\_zirconia\]. The author then digitally compared
+element. The author then digitally compared
 the CAD model of the replica, the scan of the printed zirconia replica
 and the scan of the original tooth, noting the adequate precision of the
 DLP technology for the additive manufacturing of zirconia products.\
@@ -317,7 +317,7 @@ Alharbi [101] evaluated the possibility of making prosthetic
 crowns with SLA printing technique. The author measured the accuracy of
 the printed crown at various angles with respect to the horizontal plane
 and with the use of different size of supports. The same research group
-then evaluated the crown printing accuracy using the DLP [@Reference102]
+then evaluated the crown printing accuracy using the DLP [102]
 printing technique. Both technologies proved to be accurate, with SLA
 printing which showed greater accuracy in replicating the morphology of
 the digital model. Both technologies are interesting for use in
@@ -503,6 +503,7 @@ according to its biological features and treatment response
 [114]: https://www.ncbi.nlm.nih.gov/pubmed/27031067
 [110]: https://www.ncbi.nlm.nih.gov/pubmed/28643930
 [140]: https://www.ncbi.nlm.nih.gov/pubmed/19413387
+[102]: https://www.ncbi.nlm.nih.gov/pubmed/28267830
 
 
 
