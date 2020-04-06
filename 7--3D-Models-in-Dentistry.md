@@ -451,7 +451,6 @@ according to its biological features and treatment response
 
 <img tile="3D printed surgical guide positioning for flapless osteotomies. A: Evaluation of intraoral stability. B: vertical gingiva incision with n15 surgical knife. C: vertical corticotomies made with piezoelectric instrument. D: wound sutures. E: transparent orthodontic appliance after surgery. From Cassetta et al [114]" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/guide.jpg>
 
-\
 
 [103]: https://www.ncbi.nlm.nih.gov/pubmed/26657435
 [69]: https://www.ncbi.nlm.nih.gov/pubmed/20851573
@@ -504,7 +503,3 @@ according to its biological features and treatment response
 [110]: https://www.ncbi.nlm.nih.gov/pubmed/28643930
 [140]: https://www.ncbi.nlm.nih.gov/pubmed/19413387
 [102]: https://www.ncbi.nlm.nih.gov/pubmed/28267830
-
-
-
-
