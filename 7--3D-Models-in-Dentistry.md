@@ -394,7 +394,7 @@ facilitates the production of guides for brackets positioning in the
 patient [127], which favor a fast and precise positioning of
 the brackets, and the design and manufacturing of personalized auxiliary
 tools [126]. The custom brackets were made by Krey through
-FreeCAD software and a DLP printing process \[fig:design\_brackt\]. With
+FreeCAD software and a DLP printing process. With
 the same technique a positioning splint was virtually designed and
 printed, allowing quick and precise positioning of the brackets.
 Intraoral scans at time intervals were performed and compared in MeshLab
