@@ -145,7 +145,7 @@ parameters to be set are the following:
         model
 
 At this point we will have a model without walls and we will use the
-infill to manage the parameters of the scaffold [@Reference138].
+infill to manage the parameters of the scaffold [138].
 
 -   In the ***Infill*** menu:
 
@@ -153,7 +153,7 @@ infill to manage the parameters of the scaffold [@Reference138].
         deposited in a single direction, which are perpendicular to the
         lines of the previous layer. This interposition of alternating
         lines gives rise to a complete interconnection between the
-        pores.\
+        pores.
 
     -   ***Infill Line Distance***: here we can enter a numerical value
         that will correspond to the distance between consecutive lines
