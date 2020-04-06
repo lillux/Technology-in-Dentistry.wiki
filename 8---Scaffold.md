@@ -80,23 +80,12 @@ was tested clinically on the patient; the scaffold was removed after 13
 months due to its exposure in the oral cavity. The
 slow resorption of the scaffold material and its reduced porosity have
 been pointed out to be primarily responsible for the scaffold failure
-[134].\
+[134].
 
-<img align="left" title="Left: triphase scaffold for periodontal regeneration
-with growth factors loaded microspheres. Phase A: scaffold for
-root cement regeneration. Phase B: scaffold for periodontal
-ligament regeneration. Phase C: scaffold for alveolar bone
-regeneration. Right: hystology of the scaffold seeded with DPSC
-(Dental Pulp Stem Cell). First row: microspheres loaded with
-growth factors. Second Row: empty mocrospheres. DPSC in green
-(Dental SialoPhosphoProtein, stain mineralized regions), collagen
-type I in red, resembling the periodontal ligament. Bar = 200um . From Lee
-et al [135]" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/trifase.jpg> <img align="right" title="Right: hystology of the scaffold seeded with DPSC
-(Dental Pulp Stem Cell). First row: microspheres loaded with
-growth factors. Second Row: empty mocrospheres. DPSC in green
-(Dental SialoPhosphoProtein, stain mineralized regions), collagen
-type I in red, resembling the periodontal ligament. Bar = 200um . From Lee
-et al [135]" src=https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/histo.jpg>
+Triphase scaffold for periodontal regeneration with growth factors loaded microspheres. Phase A: scaffold for root cement regeneration. Phase B: scaffold for periodontal ligament regeneration. Phase C: scaffold for alveolar bone regeneration.    |   Hystology of the scaffold seeded with DPSC (Dental Pulp Stem Cell). First row: microspheres loaded with growth factors. Second Row: empty mocrospheres. DPSC in green (Dental SialoPhosphoProtein, stain mineralized regions), collagen type I in red, resembling the periodontal ligament. Bar = 200um . From Lee et al [135]
+:-------------------------:|:-------------------------:
+![](https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/trifase.jpg)  |  ![](https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/histo.jpg)
+
 
 An interesting design for the regeneration of the periodontal complex
 was made by Lee [135]. The author created a PCL-HA structure
