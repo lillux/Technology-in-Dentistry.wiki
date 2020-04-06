@@ -173,7 +173,7 @@ number of voxels with the same volume) makes it possible to partially
 compensate for the problem.\
 This problem is always to be taken into account during image
 segmentation, because it affects the quality of the details and the
-discrimination of the boundary of different tissues.\
+discrimination of the boundary of different tissues.
 
 <img title="Illustration of the partial pixel effect: {A}: shows the actual shape of the object; {B}: shows the pixel grid applied to the original shape; {C} shows the partial pixel effect, where each pixel receives a gray scale according to the average density of the pixel, causing loss of detail. From Bibbs et al Ref. [1]" src="https://github.com/lillux/Technology-in-Dentistry/blob/master/Figures/black_partial_pixel.jpg"  >
 
