@@ -165,7 +165,7 @@ of the printer components:
 
 -   ***Microstep***: it depends on the interpolation capacity of the
     motherboard’s stepper drivers that control the stepper motor
-    [@Reference5], [@Reference6]. The microstep consists in sending low
+    [@Reference5], [6]. The microstep consists in sending low
     power pulses to the motor, to make it perform fractions of steps.
     This theoretically increases the print resolution, but as the
     interpolation increases, the torque decreases, so the motor may not
