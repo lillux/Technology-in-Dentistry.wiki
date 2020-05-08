@@ -208,7 +208,7 @@ of the printer components:
 
 -   For the extruder:
 
-    -   step / mm = (step / rev \* microstep) \* / (diameter of the
+    -   step / mm = (step / rev \* microstep) / (diameter of the
         extrusion gear \* pi)
 
     -   With reduction (*wade extruder*): step / mm = (step / rev \*
