@@ -362,7 +362,7 @@ reports of the clinical performance of total provisional removable
 prostheses made with this procedure and these materials. This concept
 could be explored, evaluating the accuracy compared to the other
 available manufacturing methods and the duration of the prosthesis over
-time, both from the perspective of the color and wear of the resin.\
+time, both from the perspective of the color and wear of the resin.
 
 The available data on digital treatment planning techniques and the use
 of additive manufacturing technologies show promising prospects in
